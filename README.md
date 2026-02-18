@@ -1,6 +1,6 @@
-# aios-squads-brasil
+# aios-squads
 
-> Equipes de AI agents trabalhando com você - Repositório Comunitário de Squads para Synkra AIOS
+> Equipes de AI agents trabalhando com você - Repositório de Squads para Synkra AIOS
 
 [![AIOS Version](https://img.shields.io/badge/AIOS-%3E%3D2.0.0-blue)](https://github.com/SynkraAI/aios-core)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
@@ -15,7 +15,7 @@ Squads são equipes modulares de agentes IA que estendem a funcionalidade do AIO
 
 ## Squads Disponíveis
 
-### Oficiais ( mantidas por aios-brasil )
+### Oficiais
 
 *Em breve...*
 
@@ -29,7 +29,7 @@ Squads são equipes modulares de agentes IA que estendem a funcionalidade do AIO
 
 ```bash
 # Adicionar este repositório como fonte de squads
-npm config set @aios-squads:registry https://github.com/aios-brasil/aios-squads-brasil
+npm config set @aios-squads:registry https://github.com/andrefrd/aios-squads
 ```
 
 ### Baixar uma Squad
@@ -37,7 +37,7 @@ npm config set @aios-squads:registry https://github.com/aios-brasil/aios-squads-
 ```bash
 # Usando o squad-downloader do AIOS
 @squad-creator
-*download-squad nome-da-squad --registry aios-brasil/aios-squads-brasil
+*download-squad nome-da-squad --registry andrefrd/aios-squads
 ```
 
 ## Como Contribuir
