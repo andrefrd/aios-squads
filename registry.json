@@ -1,0 +1,110 @@
+{
+  "$schema": "https://raw.githubusercontent.com/SynkraAI/aios-squads/main/schemas/registry-schema.json",
+  "version": "1.0.0",
+  "updated": "2026-02-18T03:24:09.118Z",
+  "description": "AIOS Squads Registry - aios-brasil Community",
+  "repository": "https://github.com/aios-brasil/aios-squads-brasil",
+  "squads": {
+    "official": [],
+    "community": [
+      {
+        "name": "expansion-creator",
+        "version": "1.0.0",
+        "path": "packages/creator-squad",
+        "description": "This expansion pack provides tools and agents to create custom AIOS-FULLSTACK expansion packs. It automates the process of creating agents, tasks, templates, workflows, and all necessary components for new domain-specific expansion packs.",
+        "author": "AIOS Team",
+        "status": "community",
+        "tags": [],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      },
+      {
+        "name": "etl-squad",
+        "version": "1.0.0",
+        "path": "packages/etl-squad",
+        "description": "Squad etl-squad",
+        "author": "Community",
+        "status": "community",
+        "tags": [],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      },
+      {
+        "name": "expansion-creator",
+        "version": "1.0.0",
+        "path": "packages/expansion-creator",
+        "description": "This expansion pack provides tools and agents to create custom AIOS-FULLSTACK expansion packs. It automates the process of creating agents, tasks, templates, workflows, and all necessary components for new domain-specific expansion packs.",
+        "author": "AIOS Team",
+        "status": "community",
+        "tags": [],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      },
+      {
+        "name": "finhealth-squad",
+        "version": "1.0.0",
+        "path": "packages/finhealth-squad",
+        "description": "Intelligent Financial Module for Healthcare with AI. Billing TISS/SUS, Medical Account Auditing, Payment Reconciliation, and Cash Flow Management for Brazilian hospitals.",
+        "author": "Noxtec <contact@noxtec.com.br>",
+        "status": "community",
+        "tags": [
+          "healthcare",
+          "fintech",
+          "billing",
+          "audit",
+          "ai-agents",
+          "tiss",
+          "sus",
+          "glosas",
+          "hospital-finance",
+          "brazilian-healthcare"
+        ],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      },
+      {
+        "name": "mmos",
+        "version": "3.0.0",
+        "path": "packages/mmos",
+        "description": "Industrial pipeline for mapping and replicating cognitive architectures of geniuses into LLMs. Uses proprietary DNA Mental™ methodology with 8-layer cognitive analysis achieving 94% clone fidelity. Transforms personalities into production-ready AI system prompts through structured 6-phase workflow (Viability → Research → Analysis → Synthesis → Implementation → Testing).",
+        "author": "Academia Lendar[IA] (Alan Nicolas)",
+        "status": "community",
+        "tags": [],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      },
+      {
+        "name": "mmos",
+        "version": "3.0.0",
+        "path": "packages/mmos-squad",
+        "description": "Industrial pipeline for mapping and replicating cognitive architectures of geniuses into LLMs. Uses proprietary DNA Mental™ methodology with 8-layer cognitive analysis achieving 94% clone fidelity. Transforms personalities into production-ready AI system prompts through structured 6-phase workflow (Viability → Research → Analysis → Synthesis → Implementation → Testing).",
+        "author": "Academia Lendar[IA] (Alan Nicolas)",
+        "status": "community",
+        "tags": [],
+        "requires": {
+          "node": ">=18.0.0",
+          "aios": ">=2.0.0"
+        }
+      }
+    ]
+  },
+  "private": {
+    "note": "Private squads are not listed here.",
+    "repositories": []
+  },
+  "contributing": {
+    "guide": "https://github.com/aios-brasil/aios-squads-brasil/blob/main/CONTRIBUTING.md",
+    "squadsGuide": "https://github.com/SynkraAI/aios-core/blob/main/docs/guides/squads-guide.md",
+    "submitProcess": "Create a PR to add your squad to packages/{your-squad-name}/"
+  }
+}

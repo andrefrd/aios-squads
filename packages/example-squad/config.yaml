@@ -1,0 +1,8 @@
+name: example-squad
+version: 1.0.0
+short-title: Example Squad
+description: >-
+  This is an example squad demonstrating the minimum structure required
+  for AIOS squads. Replace this with your squad's description.
+author: aios-brasil
+slashPrefix: example
